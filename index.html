@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coding with Eshraq qhtan makup store</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet " href="css/all.css">
+    <script src="css/all.js"></script>
+    <link rel="stylesheet " href="css/style.css">
+</head>
+
+<body dir="rtl">
+
+
+    <nav class="navbar  fixed-top bg-dark navbar-expand-lg bg-body-tertiary " data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="img/29ph.webp" class="rounded-5" width="50" height="50" r> 
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-curr ent="page" href="#">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">من نحن</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            صفحاتنا
+                        </a>
+                        <ul class="dropdown-menu text-center">
+                            <li><a class="dropdown-item" href="#">اخبارنا</a></li>
+                            <li><a class="dropdown-item" href="#">منتجاتنا</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">تسجيل الدخول </a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">اصنافنا</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+                aria-controls="offcanvasExample">
+
+
+                <div class="text-white">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>السلة</span>
+                    <!-- <i class="fa-regular fa-cart-shopping"></i> -->
+                </div>
+            </a>
+        </div>
+    </nav>
+
+    <!--//////////////////////////////////////////// carcoule -->
+    <div id="carouselExampleDark" class="carousel carousel-dark slide">
+
+
+        <!-- حق زرارات التنقل -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner ">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="img/28p.jpeg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>رفاهيتك تهمنا</h2>
+                    <p>افضل موقع تسوق بعملتك المحلية</p>
+                    <button class="btn btn-dark">تسوق لان</button>
+
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="img/6p.jpeg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>الجودة سمتنا</h2>
+                    <p>كل ما تريده واكثر سيصلك حتى باب المنزل</p>
+                    <button class="btn btn-dark">تسوق لان</button>
+
+
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/19p.jpeg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>راحتك غايتنا</h2>
+                    <p>عروض ترويجية يومية تجعلك لا تتردد بالشراء</p>
+                    <button class="btn btn-dark">تسوق لان</button>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+            <i class="fa-solid fa-angles-left myicon"></i>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+            <i class="fa-solid fa-angles-right myicon"></i>
+            <!-- <i class="fa-solid fa-angles-right"></i> -->
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- قسم المنتجات  -->
+
+
+
+    <section id="product" class="text-center m-5">
+        <div class="d-flex justify-content-center">
+            <h2 class="text-header pb-2">المنتجات</h2>
+        </div>
+
+
+        <div class="d-flex justify-content-center mt-4 mb-5">
+            <button class="btn btn-primary m-2">الكل</button>
+            <button class="btn btn-primary m-2">الاكثر مبيعا</button>
+            <button class="btn btn-primary m-2">السمات</button>
+            <button class="btn btn-primary m-2">الاحدث</button>
+            <button class="btn btn-primary m-2">الخصومات</button>
+        </div>
+
+
+
+        <!-- قسم الصور المعروضة -->
+        <div class="container">
+            <div class="d-flex justify-content-around flex-wrap ">
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/14p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">بلاشر فاتح</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/24p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">صابون بالكربون</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/22p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">ادوات تنظيف</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/16p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">فرش ناعمة</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/27p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">برايمر غامق</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/30p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">فونديشن مطفي</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/31p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">حمرة حمراء</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/21p.jpeg" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">حمرة كبدي</h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/23p.jpeg" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">خصلات شعر </h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+                <div class="card p-0 text-center m-2  " style="width: 15rem ; height: 25rem;">
+                    <img src="img/18p.webp" class="card-img-top  " alt="..." data-bs-toggle="modal"
+                        data-bs-target="#exampleModal  ">
+                    <div class="card-body">
+                        <div class="bluecimon mt-2 mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="card-title">بلاشر ملونة </h5>
+                        <p class="card-text fw-bold blue">70$</p>
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <section class="contact-us text-center pt-5" id="contact">
+        <h2 class="blue text-header d-inline-block pb-2 mt-5 mb-5">
+            تواصل معنا
+        </h2>
+        <p class="blue"> براند متجر متخصص لجميع ما تحتاحة المراة لعصرية براند متجر متخصص لجميع ما تحتاحة المراة لعصرية
+            براند متجر متخصص لجميع ما تحتاحة المراة لعصرية </p>
+<div class="input-group mb-3">
+        <input class="form-control border-start-0 text-center border=raduis" type="text "
+            placeholder="البريد الالكتروني">
+        <button class="btn btn-primary"> اشترك معنا </button>
+</div>
+        </div>
+    </section>
+
+    <!-- offcanvasExample -->
+
+
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">الطلبيات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="text-center">
+                <img src="img/18p.webp" class="img-thumbnail  offcanvas-img" alt="">
+                <p>تيشرت بونو </p>
+                <p class="offcanvas-price">60 $</p>
+            </div>
+            <hr>
+            <div class="text-center">
+                <img src="img/23p.jpeg" class="img-thumbnail  offcanvas-img" alt="">
+                <p>تيشرت بونو </p>
+                <p class="offcanvas-price">60 $</p>
+            </div>
+            <hr>
+            <div class="text-center">
+                <img src="img/21p.jpeg" class="img-thumbnail  offcanvas-img" alt="">
+                <p>تيشرت بونو </p>
+                <p class="offcanvas-price">60 $</p>
+            </div>
+            <hr>
+            <div class="text-center">
+                <img src="img/27p.webp" class="img-thumbnail  offcanvas-img" alt="">
+                <p>تيشرت بونو </p>
+                <p class="offcanvas-price">60 $</p>
+            </div>
+            <hr>
+            <div class="text-center">
+                <img src="img/23p.jpeg" class="img-thumbnail  offcanvas-img" alt="">
+                <p>تيشرت بونو </p>
+                <p class="offcanvas-price">60 $</p>
+            </div>
+            <hr>
+            <div class="text-center">
+                <img src="img/18p.webp" class="img-thumbnail  offcanvas-img" alt="">
+                <p>تيشرت بونو </p>
+                <p class="offcanvas-price">60 $</p>
+            </div>
+            <hr>
+            <h5 class="text-center offcanvas-header2">الاجمالي:250$</h5>
+            <hr>
+            <div class="text-center">
+                <button class="btn btn-dark">إكمال الشراء </button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- Modal  لمن نكلك الصورة-->
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">تفاصيل المنتج</h1>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col">
+
+
+                            <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner bg-dark " style="height:300px !important;">
+                                    <div class="carousel-item active" data-bs-interval="10000">
+                                        <img src="img/31p.webp" class="d-block w-100" style="height:300px !important;"
+                                            alt="...">
+                                    </div>
+                                    <div class="carousel-item" data-bs-interval="2000">
+                                        <img src="img/2p.jpeg" class="d-block w-100" style="height:300px !important;"
+                                            alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="img/30p.webp" class="d-block w-100" style="height:300px !important;"
+                                            alt="...">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button"
+                                    data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+                                    <i class="fa-solid fa-angles-left myicon"></i>
+
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button"
+                                    data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+                                    <i class="fa-solid fa-angles-right myicon"></i>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+
+                        </div>
+                        <div class="col">
+                            <div class="p-4">
+                                <h2>بلاشر فاتح</h2>
+                                <p> بلاشر بالوانه الجميلة والاكثر </p>
+                                <p> 70 $</p>
+                                <button class="btn btn-primary">
+                                    اضافة الى السلة
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-dark" data-bs-dismiss="modal">اغلاق</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="jquery/jquery.js"></script>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
